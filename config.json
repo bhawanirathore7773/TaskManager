@@ -1,0 +1,11 @@
+{
+  "live_enabled": true,
+  "bridge_token": "8b5364ffadfeecf1b4d92d282f23b4eb5155f6cd441203e7bd3135587eb56029",
+  "storage_key": "23a10369ee00c8b95fb19e00277062dde712ed3854b52047f18fbdcbd91a9725",
+  "employees": {
+    "10001221": {
+      "hash": "a014ff24a424bca1d09b4810500f8d7ae6e5c17803dc4b0c71a9aa384a508f19",
+      "type": "onroll"
+    }
+  }
+}
